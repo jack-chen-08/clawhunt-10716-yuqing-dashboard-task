@@ -1,0 +1,964 @@
+{
+  "default": {
+    "filters": {
+      "range": "30d",
+      "from": "",
+      "to": "",
+      "channel": "all",
+      "category": "all",
+      "priority": "all"
+    },
+    "invalidRange": false,
+    "windowStart": "2026-08-29",
+    "windowEnd": "2026-09-27",
+    "kpi": {
+      "clues": 6304,
+      "reviewed": 5694,
+      "disposed": 4710,
+      "closed": 5014,
+      "reignitedClosed": 230,
+      "unReviewed": 610,
+      "unDisposed": 1594,
+      "firstReviewRate": 86.7053038285915,
+      "disposeRate": 84.67091295116774,
+      "sentimentAvg": 3,
+      "reigniteRate": 4.587155963302752
+    },
+    "overdueTotal": 1382,
+    "overdueRatio": 21.92258883248731,
+    "partCounts": {
+      "处置": 625,
+      "两者": 97,
+      "首次研判": 660
+    },
+    "top5": [
+      {
+        "clueId": "T00014084",
+        "overdueMin": 3453.2,
+        "part": "处置"
+      },
+      {
+        "clueId": "T00010679",
+        "overdueMin": 3432.5,
+        "part": "处置"
+      },
+      {
+        "clueId": "T00014962",
+        "overdueMin": 3405.6,
+        "part": "两者"
+      },
+      {
+        "clueId": "T00001053",
+        "overdueMin": 3324.7,
+        "part": "处置"
+      },
+      {
+        "clueId": "T00015479",
+        "overdueMin": 3323.4,
+        "part": "处置"
+      }
+    ],
+    "categories": [
+      {
+        "name": "住宿体验",
+        "count": 692
+      },
+      {
+        "name": "景区服务",
+        "count": 692
+      },
+      {
+        "name": "环境卫生",
+        "count": 588
+      },
+      {
+        "name": "餐饮质量",
+        "count": 557
+      },
+      {
+        "name": "安全秩序",
+        "count": 538
+      },
+      {
+        "name": "门票价格",
+        "count": 530
+      },
+      {
+        "name": "交通接驳",
+        "count": 519
+      },
+      {
+        "name": "文创商品",
+        "count": 450
+      },
+      {
+        "name": "其他",
+        "count": 1738
+      }
+    ],
+    "shiftRows": [
+      {
+        "shift": "一班",
+        "clues": 1593,
+        "firstReviewRate": 86.76774638180565,
+        "disposeRate": 85.76214405360135
+      },
+      {
+        "shift": "二班",
+        "clues": 1499,
+        "firstReviewRate": 87.72826880934988,
+        "disposeRate": 83.91003460207612
+      },
+      {
+        "shift": "三班",
+        "clues": 1502,
+        "firstReviewRate": 86.77867056245434,
+        "disposeRate": 83.98607484769364
+      },
+      {
+        "shift": "夜班",
+        "clues": 1536,
+        "firstReviewRate": 85.71428571428571,
+        "disposeRate": 85.11904761904762
+      }
+    ],
+    "analystPointCount": 123,
+    "trendLen": 30,
+    "heatSum": 6304
+  },
+  "channelWeibo": {
+    "filters": {
+      "range": "30d",
+      "from": "",
+      "to": "",
+      "channel": "微博",
+      "category": "all",
+      "priority": "all"
+    },
+    "invalidRange": false,
+    "windowStart": "2026-08-29",
+    "windowEnd": "2026-09-27",
+    "kpi": {
+      "clues": 2162,
+      "reviewed": 1966,
+      "disposed": 1618,
+      "closed": 1732,
+      "reignitedClosed": 67,
+      "unReviewed": 196,
+      "unDisposed": 544,
+      "firstReviewRate": 86.36826042726348,
+      "disposeRate": 84.85784919653894,
+      "sentimentAvg": 3,
+      "reigniteRate": 3.868360277136259
+    },
+    "overdueTotal": 475,
+    "overdueRatio": 21.970397779833487,
+    "partCounts": {
+      "处置": 207,
+      "两者": 38,
+      "首次研判": 230
+    },
+    "top5": [
+      {
+        "clueId": "T00014084",
+        "overdueMin": 3453.2,
+        "part": "处置"
+      },
+      {
+        "clueId": "T00010679",
+        "overdueMin": 3432.5,
+        "part": "处置"
+      },
+      {
+        "clueId": "T00015774",
+        "overdueMin": 3177.4,
+        "part": "处置"
+      },
+      {
+        "clueId": "T00004376",
+        "overdueMin": 3063.7,
+        "part": "处置"
+      },
+      {
+        "clueId": "T00005075",
+        "overdueMin": 3029.1,
+        "part": "两者"
+      }
+    ],
+    "categories": [
+      {
+        "name": "景区服务",
+        "count": 242
+      },
+      {
+        "name": "住宿体验",
+        "count": 230
+      },
+      {
+        "name": "环境卫生",
+        "count": 203
+      },
+      {
+        "name": "餐饮质量",
+        "count": 193
+      },
+      {
+        "name": "交通接驳",
+        "count": 175
+      },
+      {
+        "name": "门票价格",
+        "count": 175
+      },
+      {
+        "name": "安全秩序",
+        "count": 168
+      },
+      {
+        "name": "文创商品",
+        "count": 165
+      },
+      {
+        "name": "其他",
+        "count": 611
+      }
+    ],
+    "shiftRows": [
+      {
+        "shift": "一班",
+        "clues": 529,
+        "firstReviewRate": 85.36082474226804,
+        "disposeRate": 86.96741854636592
+      },
+      {
+        "shift": "二班",
+        "clues": 528,
+        "firstReviewRate": 85.71428571428571,
+        "disposeRate": 84.23645320197043
+      },
+      {
+        "shift": "三班",
+        "clues": 558,
+        "firstReviewRate": 88.75968992248062,
+        "disposeRate": 83.60655737704919
+      },
+      {
+        "shift": "夜班",
+        "clues": 494,
+        "firstReviewRate": 85.24229074889867,
+        "disposeRate": 84.49197860962568
+      }
+    ],
+    "analystPointCount": 123,
+    "trendLen": 30,
+    "heatSum": 2162
+  },
+  "range7d": {
+    "filters": {
+      "range": "7d",
+      "from": "",
+      "to": "",
+      "channel": "all",
+      "category": "all",
+      "priority": "all"
+    },
+    "invalidRange": false,
+    "windowStart": "2026-09-21",
+    "windowEnd": "2026-09-27",
+    "kpi": {
+      "clues": 1443,
+      "reviewed": 1315,
+      "disposed": 1094,
+      "closed": 1157,
+      "reignitedClosed": 50,
+      "unReviewed": 128,
+      "unDisposed": 349,
+      "firstReviewRate": 88.8212927756654,
+      "disposeRate": 85.92321755027422,
+      "sentimentAvg": 3,
+      "reigniteRate": 4.32152117545376
+    },
+    "overdueTotal": 279,
+    "overdueRatio": 19.334719334719335,
+    "partCounts": {
+      "处置": 132,
+      "两者": 22,
+      "首次研判": 125
+    },
+    "top5": [
+      {
+        "clueId": "T00001053",
+        "overdueMin": 3324.7,
+        "part": "处置"
+      },
+      {
+        "clueId": "T00005143",
+        "overdueMin": 3149.3,
+        "part": "处置"
+      },
+      {
+        "clueId": "T00015713",
+        "overdueMin": 3083.4,
+        "part": "处置"
+      },
+      {
+        "clueId": "T00009834",
+        "overdueMin": 3008.1,
+        "part": "处置"
+      },
+      {
+        "clueId": "T00010930",
+        "overdueMin": 2973.9,
+        "part": "两者"
+      }
+    ],
+    "categories": [
+      {
+        "name": "景区服务",
+        "count": 180
+      },
+      {
+        "name": "住宿体验",
+        "count": 156
+      },
+      {
+        "name": "环境卫生",
+        "count": 138
+      },
+      {
+        "name": "餐饮质量",
+        "count": 128
+      },
+      {
+        "name": "交通接驳",
+        "count": 124
+      },
+      {
+        "name": "门票价格",
+        "count": 118
+      },
+      {
+        "name": "安全秩序",
+        "count": 115
+      },
+      {
+        "name": "活动体验",
+        "count": 108
+      },
+      {
+        "name": "其他",
+        "count": 376
+      }
+    ],
+    "shiftRows": [
+      {
+        "shift": "一班",
+        "clues": 361,
+        "firstReviewRate": 86.80981595092024,
+        "disposeRate": 85.60885608856088
+      },
+      {
+        "shift": "二班",
+        "clues": 346,
+        "firstReviewRate": 90,
+        "disposeRate": 84.42028985507247
+      },
+      {
+        "shift": "三班",
+        "clues": 342,
+        "firstReviewRate": 88.1619937694704,
+        "disposeRate": 87.27272727272727
+      },
+      {
+        "shift": "夜班",
+        "clues": 346,
+        "firstReviewRate": 90.59561128526646,
+        "disposeRate": 87.40458015267176
+      }
+    ],
+    "analystPointCount": 123,
+    "trendLen": 7,
+    "heatSum": 1443
+  },
+  "priorityL1": {
+    "filters": {
+      "range": "30d",
+      "from": "",
+      "to": "",
+      "channel": "all",
+      "category": "all",
+      "priority": "L1"
+    },
+    "invalidRange": false,
+    "windowStart": "2026-08-29",
+    "windowEnd": "2026-09-27",
+    "kpi": {
+      "clues": 587,
+      "reviewed": 526,
+      "disposed": 435,
+      "closed": 467,
+      "reignitedClosed": 22,
+      "unReviewed": 61,
+      "unDisposed": 152,
+      "firstReviewRate": 85.93155893536122,
+      "disposeRate": 82.5287356321839,
+      "sentimentAvg": 2.9,
+      "reigniteRate": 4.710920770877944
+    },
+    "overdueTotal": 139,
+    "overdueRatio": 23.679727427597953,
+    "partCounts": {
+      "处置": 65,
+      "两者": 11,
+      "首次研判": 63
+    },
+    "top5": [
+      {
+        "clueId": "T00010537",
+        "overdueMin": 286.3,
+        "part": "处置"
+      },
+      {
+        "clueId": "T00015808",
+        "overdueMin": 280,
+        "part": "处置"
+      },
+      {
+        "clueId": "T00010893",
+        "overdueMin": 279.4,
+        "part": "处置"
+      },
+      {
+        "clueId": "T00014272",
+        "overdueMin": 278.9,
+        "part": "两者"
+      },
+      {
+        "clueId": "T00005057",
+        "overdueMin": 268.7,
+        "part": "处置"
+      }
+    ],
+    "categories": [
+      {
+        "name": "景区服务",
+        "count": 71
+      },
+      {
+        "name": "住宿体验",
+        "count": 63
+      },
+      {
+        "name": "安全秩序",
+        "count": 61
+      },
+      {
+        "name": "退改纠纷",
+        "count": 52
+      },
+      {
+        "name": "门票价格",
+        "count": 52
+      },
+      {
+        "name": "餐饮质量",
+        "count": 50
+      },
+      {
+        "name": "交通接驳",
+        "count": 46
+      },
+      {
+        "name": "环境卫生",
+        "count": 44
+      },
+      {
+        "name": "其他",
+        "count": 148
+      }
+    ],
+    "shiftRows": [
+      {
+        "shift": "一班",
+        "clues": 148,
+        "firstReviewRate": 86.56716417910447,
+        "disposeRate": 80
+      },
+      {
+        "shift": "二班",
+        "clues": 143,
+        "firstReviewRate": 86.36363636363636,
+        "disposeRate": 80
+      },
+      {
+        "shift": "三班",
+        "clues": 135,
+        "firstReviewRate": 91.2,
+        "disposeRate": 85.29411764705883
+      },
+      {
+        "shift": "夜班",
+        "clues": 141,
+        "firstReviewRate": 81.88976377952756,
+        "disposeRate": 85.57692307692307
+      }
+    ],
+    "analystPointCount": 123,
+    "trendLen": 30,
+    "heatSum": 587
+  },
+  "category": {
+    "filters": {
+      "range": "30d",
+      "from": "",
+      "to": "",
+      "channel": "all",
+      "category": "景区服务",
+      "priority": "all"
+    },
+    "invalidRange": false,
+    "windowStart": "2026-08-29",
+    "windowEnd": "2026-09-27",
+    "kpi": {
+      "clues": 692,
+      "reviewed": 629,
+      "disposed": 510,
+      "closed": 548,
+      "reignitedClosed": 19,
+      "unReviewed": 63,
+      "unDisposed": 182,
+      "firstReviewRate": 85.85055643879174,
+      "disposeRate": 85.68627450980392,
+      "sentimentAvg": 3.1,
+      "reigniteRate": 3.4671532846715327
+    },
+    "overdueTotal": 149,
+    "overdueRatio": 21.53179190751445,
+    "partCounts": {
+      "两者": 13,
+      "处置": 60,
+      "首次研判": 76
+    },
+    "top5": [
+      {
+        "clueId": "T00014962",
+        "overdueMin": 3405.6,
+        "part": "两者"
+      },
+      {
+        "clueId": "T00006551",
+        "overdueMin": 2859.7,
+        "part": "处置"
+      },
+      {
+        "clueId": "T00008773",
+        "overdueMin": 2775.3,
+        "part": "处置"
+      },
+      {
+        "clueId": "T00013391",
+        "overdueMin": 2763.1,
+        "part": "处置"
+      },
+      {
+        "clueId": "T00013337",
+        "overdueMin": 2527.5,
+        "part": "两者"
+      }
+    ],
+    "categories": [
+      {
+        "name": "景区服务",
+        "count": 692
+      }
+    ],
+    "shiftRows": [
+      {
+        "shift": "一班",
+        "clues": 155,
+        "firstReviewRate": 82.63888888888889,
+        "disposeRate": 79.13043478260869
+      },
+      {
+        "shift": "二班",
+        "clues": 164,
+        "firstReviewRate": 86.66666666666667,
+        "disposeRate": 86.56716417910447
+      },
+      {
+        "shift": "三班",
+        "clues": 167,
+        "firstReviewRate": 89.54248366013073,
+        "disposeRate": 85.36585365853658
+      },
+      {
+        "shift": "夜班",
+        "clues": 177,
+        "firstReviewRate": 84.7560975609756,
+        "disposeRate": 91.72932330827066
+      }
+    ],
+    "analystPointCount": 123,
+    "trendLen": 30,
+    "heatSum": 692
+  },
+  "custom10d": {
+    "filters": {
+      "range": "custom",
+      "from": "2026-07-10",
+      "to": "2026-07-19",
+      "channel": "all",
+      "category": "all",
+      "priority": "all"
+    },
+    "invalidRange": false,
+    "windowStart": "2026-07-10",
+    "windowEnd": "2026-07-19",
+    "kpi": {
+      "clues": 2031,
+      "reviewed": 1837,
+      "disposed": 1529,
+      "closed": 1647,
+      "reignitedClosed": 72,
+      "unReviewed": 194,
+      "unDisposed": 502,
+      "firstReviewRate": 85.68317909635275,
+      "disposeRate": 86.39633747547416,
+      "sentimentAvg": 2.9,
+      "reigniteRate": 4.371584699453552
+    },
+    "overdueTotal": 445,
+    "overdueRatio": 21.91038897095027,
+    "partCounts": {
+      "两者": 26,
+      "处置": 182,
+      "首次研判": 237
+    },
+    "top5": [
+      {
+        "clueId": "T00016450",
+        "overdueMin": 3386.3,
+        "part": "两者"
+      },
+      {
+        "clueId": "T00006530",
+        "overdueMin": 3347.4,
+        "part": "处置"
+      },
+      {
+        "clueId": "T00002308",
+        "overdueMin": 3337.9,
+        "part": "处置"
+      },
+      {
+        "clueId": "T00002753",
+        "overdueMin": 3325.5,
+        "part": "处置"
+      },
+      {
+        "clueId": "T00010317",
+        "overdueMin": 3306.3,
+        "part": "处置"
+      }
+    ],
+    "categories": [
+      {
+        "name": "住宿体验",
+        "count": 223
+      },
+      {
+        "name": "景区服务",
+        "count": 209
+      },
+      {
+        "name": "门票价格",
+        "count": 190
+      },
+      {
+        "name": "环境卫生",
+        "count": 185
+      },
+      {
+        "name": "交通接驳",
+        "count": 178
+      },
+      {
+        "name": "餐饮质量",
+        "count": 177
+      },
+      {
+        "name": "活动体验",
+        "count": 163
+      },
+      {
+        "name": "安全秩序",
+        "count": 156
+      },
+      {
+        "name": "其他",
+        "count": 550
+      }
+    ],
+    "shiftRows": [
+      {
+        "shift": "一班",
+        "clues": 524,
+        "firstReviewRate": 84.0670859538784,
+        "disposeRate": 84.61538461538461
+      },
+      {
+        "shift": "二班",
+        "clues": 501,
+        "firstReviewRate": 85.74423480083857,
+        "disposeRate": 87.04156479217605
+      },
+      {
+        "shift": "三班",
+        "clues": 486,
+        "firstReviewRate": 86.09865470852019,
+        "disposeRate": 86.17021276595744
+      },
+      {
+        "shift": "夜班",
+        "clues": 469,
+        "firstReviewRate": 86.50602409638554,
+        "disposeRate": 87.53623188405797
+      }
+    ],
+    "analystPointCount": 123,
+    "trendLen": 10,
+    "heatSum": 2031
+  },
+  "combined": {
+    "filters": {
+      "range": "7d",
+      "from": "",
+      "to": "",
+      "channel": "微博",
+      "category": "all",
+      "priority": "L2"
+    },
+    "invalidRange": false,
+    "windowStart": "2026-09-21",
+    "windowEnd": "2026-09-27",
+    "kpi": {
+      "clues": 117,
+      "reviewed": 109,
+      "disposed": 86,
+      "closed": 99,
+      "reignitedClosed": 4,
+      "unReviewed": 8,
+      "unDisposed": 31,
+      "firstReviewRate": 88.9908256880734,
+      "disposeRate": 82.55813953488372,
+      "sentimentAvg": 3,
+      "reigniteRate": 4.040404040404041
+    },
+    "overdueTotal": 24,
+    "overdueRatio": 20.51282051282051,
+    "partCounts": {
+      "处置": 12,
+      "两者": 3,
+      "首次研判": 9
+    },
+    "top5": [
+      {
+        "clueId": "T00013993",
+        "overdueMin": 567.7,
+        "part": "处置"
+      },
+      {
+        "clueId": "T00013982",
+        "overdueMin": 558.7,
+        "part": "两者"
+      },
+      {
+        "clueId": "T00008380",
+        "overdueMin": 543.1,
+        "part": "处置"
+      },
+      {
+        "clueId": "T00017146",
+        "overdueMin": 531.7,
+        "part": "处置"
+      },
+      {
+        "clueId": "T00012174",
+        "overdueMin": 514.2,
+        "part": "处置"
+      }
+    ],
+    "categories": [
+      {
+        "name": "住宿体验",
+        "count": 17
+      },
+      {
+        "name": "景区服务",
+        "count": 17
+      },
+      {
+        "name": "活动体验",
+        "count": 12
+      },
+      {
+        "name": "餐饮质量",
+        "count": 11
+      },
+      {
+        "name": "交通接驳",
+        "count": 10
+      },
+      {
+        "name": "导游服务",
+        "count": 10
+      },
+      {
+        "name": "环境卫生",
+        "count": 10
+      },
+      {
+        "name": "安全秩序",
+        "count": 7
+      },
+      {
+        "name": "其他",
+        "count": 23
+      }
+    ],
+    "shiftRows": [
+      {
+        "shift": "一班",
+        "clues": 40,
+        "firstReviewRate": 85.71428571428571,
+        "disposeRate": 72.41379310344827
+      },
+      {
+        "shift": "二班",
+        "clues": 20,
+        "firstReviewRate": 84.21052631578947,
+        "disposeRate": 93.33333333333333
+      },
+      {
+        "shift": "三班",
+        "clues": 28,
+        "firstReviewRate": 92.5925925925926,
+        "disposeRate": 92
+      },
+      {
+        "shift": "夜班",
+        "clues": 26,
+        "firstReviewRate": 92.3076923076923,
+        "disposeRate": 76.47058823529412
+      }
+    ],
+    "analystPointCount": 73,
+    "trendLen": 7,
+    "heatSum": 117
+  },
+  "invalidBackwards": {
+    "filters": {
+      "range": "custom",
+      "from": "2026-09-27",
+      "to": "2026-08-01",
+      "channel": "all",
+      "category": "all",
+      "priority": "all"
+    },
+    "invalidRange": true,
+    "windowStart": "2026-09-27",
+    "windowEnd": "2026-08-01",
+    "kpi": {
+      "clues": 0,
+      "reviewed": 0,
+      "disposed": 0,
+      "closed": 0,
+      "reignitedClosed": 0,
+      "unReviewed": 0,
+      "unDisposed": 0,
+      "firstReviewRate": null,
+      "disposeRate": null,
+      "sentimentAvg": null,
+      "reigniteRate": null
+    },
+    "overdueTotal": 0,
+    "overdueRatio": null,
+    "partCounts": {},
+    "top5": [],
+    "categories": [],
+    "shiftRows": [],
+    "analystPointCount": 0,
+    "trendLen": 0,
+    "heatSum": 0
+  },
+  "invalidOutOfRange": {
+    "filters": {
+      "range": "custom",
+      "from": "2026-01-01",
+      "to": "2026-01-05",
+      "channel": "all",
+      "category": "all",
+      "priority": "all"
+    },
+    "invalidRange": true,
+    "windowStart": "2026-01-01",
+    "windowEnd": "2026-01-05",
+    "kpi": {
+      "clues": 0,
+      "reviewed": 0,
+      "disposed": 0,
+      "closed": 0,
+      "reignitedClosed": 0,
+      "unReviewed": 0,
+      "unDisposed": 0,
+      "firstReviewRate": null,
+      "disposeRate": null,
+      "sentimentAvg": null,
+      "reigniteRate": null
+    },
+    "overdueTotal": 0,
+    "overdueRatio": null,
+    "partCounts": {},
+    "top5": [],
+    "categories": [],
+    "shiftRows": [],
+    "analystPointCount": 0,
+    "trendLen": 0,
+    "heatSum": 0
+  },
+  "empty": {
+    "filters": {
+      "range": "7d",
+      "from": "",
+      "to": "",
+      "channel": "地方论坛",
+      "category": "活动体验",
+      "priority": "L1"
+    },
+    "invalidRange": false,
+    "windowStart": "2026-09-21",
+    "windowEnd": "2026-09-27",
+    "kpi": {
+      "clues": 0,
+      "reviewed": 0,
+      "disposed": 0,
+      "closed": 0,
+      "reignitedClosed": 0,
+      "unReviewed": 0,
+      "unDisposed": 0,
+      "firstReviewRate": null,
+      "disposeRate": null,
+      "sentimentAvg": null,
+      "reigniteRate": null
+    },
+    "overdueTotal": 0,
+    "overdueRatio": null,
+    "partCounts": {},
+    "top5": [],
+    "categories": [],
+    "shiftRows": [],
+    "analystPointCount": 0,
+    "trendLen": 7,
+    "heatSum": 0
+  }
+}

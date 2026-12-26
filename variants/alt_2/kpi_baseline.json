@@ -1,0 +1,138 @@
+{
+  "generated_by": "scripts/compute_kpi.ts（从 02_input/data 五份 CSV 复算，非手写）",
+  "seed": 20260710,
+  "default_filters": {
+    "range": "30d",
+    "from": "",
+    "to": "",
+    "channel": "all",
+    "category": "all",
+    "priority": "all"
+  },
+  "window": {
+    "start": "2026-08-29",
+    "end": "2026-09-27"
+  },
+  "tolerance_pct": 0.5,
+  "clean_stats": {
+    "clueRows": 17280,
+    "duplicateRows": 39,
+    "badDisposedRows": 10,
+    "utcConvertedRows": 31,
+    "sentimentZeroRows": 22,
+    "unknownTopicL2Rows": 10,
+    "reigniteFromEvent": 24,
+    "eventRows": 86400,
+    "crossMidnightRows": 8988
+  },
+  "kpi": {
+    "clues": 6304,
+    "reviewed": 5694,
+    "disposed": 4710,
+    "closed": 5014,
+    "reignitedClosed": 230,
+    "unReviewed": 610,
+    "unDisposed": 1594,
+    "firstReviewRate": 86.7053038285915,
+    "disposeRate": 84.67091295116774,
+    "sentimentAvg": 3,
+    "reigniteRate": 4.587155963302752
+  },
+  "overdue": {
+    "total": 1382,
+    "ratio": 21.92258883248731,
+    "top5": [
+      {
+        "clue_id": "T00014084",
+        "overdue_min": 3453.2,
+        "overdue_part": "处置"
+      },
+      {
+        "clue_id": "T00010679",
+        "overdue_min": 3432.5,
+        "overdue_part": "处置"
+      },
+      {
+        "clue_id": "T00014962",
+        "overdue_min": 3405.6,
+        "overdue_part": "两者"
+      },
+      {
+        "clue_id": "T00001053",
+        "overdue_min": 3324.7,
+        "overdue_part": "处置"
+      },
+      {
+        "clue_id": "T00015479",
+        "overdue_min": 3323.4,
+        "overdue_part": "处置"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "name": "住宿体验",
+      "count": 692
+    },
+    {
+      "name": "景区服务",
+      "count": 692
+    },
+    {
+      "name": "环境卫生",
+      "count": 588
+    },
+    {
+      "name": "餐饮质量",
+      "count": 557
+    },
+    {
+      "name": "安全秩序",
+      "count": 538
+    },
+    {
+      "name": "门票价格",
+      "count": 530
+    },
+    {
+      "name": "交通接驳",
+      "count": 519
+    },
+    {
+      "name": "文创商品",
+      "count": 450
+    },
+    {
+      "name": "其他",
+      "count": 1738
+    }
+  ],
+  "top_categories_sum": 6304,
+  "shift_rows": [
+    {
+      "shift": "一班",
+      "clues": 1593,
+      "firstReviewRate": 86.76774638180565,
+      "disposeRate": 85.76214405360135
+    },
+    {
+      "shift": "二班",
+      "clues": 1499,
+      "firstReviewRate": 87.72826880934988,
+      "disposeRate": 83.91003460207612
+    },
+    {
+      "shift": "三班",
+      "clues": 1502,
+      "firstReviewRate": 86.77867056245434,
+      "disposeRate": 83.98607484769364
+    },
+    {
+      "shift": "夜班",
+      "clues": 1536,
+      "firstReviewRate": 85.71428571428571,
+      "disposeRate": 85.11904761904762
+    }
+  ],
+  "analyst_point_count": 123
+}

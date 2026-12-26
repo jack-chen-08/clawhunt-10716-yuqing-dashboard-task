@@ -1,0 +1,124 @@
+# 10716 干净目录复跑日志
+# date=2026-12-26T16:13:09+08:00  host=Linux 6.6.87.2-microsoft-standard-WSL2  node=v22.22.3  npm=10.9.8  python=Python 3.12.13
+# 目录：交付_10716（不含 node_modules / dist，npm ci 现装）
+
+### 1) npm ci
+$ npm ci --no-audit --no-fund
+npm warn deprecated readdir-scoped-modules@1.1.0: This functionality has been moved to @npmcli/fs
+npm warn deprecated osenv@0.1.5: This package is no longer supported.
+npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+npm warn deprecated debuglog@1.0.1: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
+npm warn deprecated read-package-json@2.1.2: This package is no longer supported. Please use @npmcli/package-json instead.
+npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+npm warn deprecated read-installed@4.0.3: This package is no longer supported.
+
+added 139 packages in 1m
+exit=0
+
+### 2) npm run build
+$ npm run build
+
+> yuqing-dashboard@1.0.0 build
+> tsc --noEmit -p tsconfig.json && vite build
+
+vite v6.4.6 building for production...
+transforming...
+✓ 39 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.41 kB │ gzip:  0.31 kB
+dist/assets/index-C5q5__da.css    5.19 kB │ gzip:  1.58 kB
+dist/assets/index-DXXYB2iv.js   172.73 kB │ gzip: 56.73 kB
+✓ built in 2.39s
+exit=0
+
+### 3) 验收器 03_reference（应 exit 0）
+$ env TARGET=03_reference npx tsx ../04_verifier/verify.ts
+ok   K6-two-denominators reviewed=5694 disposed=4710
+ok   K7-window-30d 2026-08-29~2026-09-27
+ok   D1-trend-days-sum len=30 sum=6304
+ok   D2-heat-sum 6304
+ok   D3-heat-shape 7x24
+ok   D4-category-top8 n=9 top=8 sum=6304
+ok   D5-shift-rows n=4
+ok   D6-analyst-active-only n=123
+ok   O1-overdue-total 1382 vs 1382
+ok   O2-overdue-ratio 21.92258883248731 vs 21.92258883248731
+ok   O3-overdue-sort n=1382
+ok   O4-overdue-top1 T00014084
+ok   O5-overdue-strict-limit 超时行均为用时≥时限
+ok   F1-channel-filter 2162 < 6304
+ok   F2-priority-filter 587
+ok   F3-category-filter 692
+ok   W1-invalid-range-flag invalid=true
+ok   W2-invalid-range-empty clues=0
+ok   W3-out-of-range-flag invalid=true
+ok   W4-empty-valid clues=0
+ok   U1-url-roundtrip range=custom&from=2026-08-01&to=2026-08-15&channel=%E5%BE%AE%E5%8D%9A&category=%E6%99%AF%E5%8C%BA%E6%9C%8D%E5%8A%A1&priority=L2 -> {"range":"custom","from":"2026-08-01","to":"2026-08-15","channel":"微博","category":"景区服务","priority":"L2"}
+ok   V1-recent-10 n=10
+ok   R1-rubric-18 n=18
+ok   R2-rubric-ids-unique uniq=18
+SUMMARY target=03_reference passed=36 failed=0 dims={"visual":6,"functional":8,"quantitative":4}
+exit=0
+
+### 4) rubric 结构校验
+$ npx tsx tools/check_rubric.ts
+PASS rubric: 18 条 {"visual":6,"functional":8,"quantitative":4} auto=18
+exit=0
+
+### 5) Playwright 18 用例
+$ npx playwright test --reporter=line
+
+Running 18 tests using 1 worker
+
+[1/18] tests/dashboard.spec.ts:24:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › V1 指标卡顺序与口径
+[2/18] tests/dashboard.spec.ts:39:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › V2 趋势折线四平台分色
+[3/18] tests/dashboard.spec.ts:52:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › V3 分类横条 Top8 降序
+[4/18] tests/dashboard.spec.ts:70:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › V4 热力图 7x24 与悬浮提示
+[5/18] tests/dashboard.spec.ts:83:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › V5 班组达标率成对条形
+[6/18] tests/dashboard.spec.ts:98:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › V6 1280/768 两档响应式
+[7/18] tests/dashboard.spec.ts:115:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › F1 时间范围三选一与非法提示
+[8/18] tests/dashboard.spec.ts:128:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › F2 平台筛选五处联动
+[9/18] tests/dashboard.spec.ts:146:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › F3 话题分类筛选联动
+[10/18] tests/dashboard.spec.ts:154:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › F4 风险等级筛选联动
+[11/18] tests/dashboard.spec.ts:161:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › F5 筛选状态可分享
+[12/18] tests/dashboard.spec.ts:181:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › F6 超时队列排序与筛选
+[13/18] tests/dashboard.spec.ts:197:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › F7 导出 CSV 与视图一致
+[14/18] tests/dashboard.spec.ts:212:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › F8 散点点选与最近 10 条
+[15/18] tests/dashboard.spec.ts:231:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › Q1 五指标卡与基线一致
+[16/18] tests/dashboard.spec.ts:240:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › Q2 超时条数与占比与基线一致
+[17/18] tests/dashboard.spec.ts:247:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › Q3 清洗口径与脏数据一致
+[18/18] tests/dashboard.spec.ts:264:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › Q4 首屏与重绘性能预算
+  18 passed (1.7m)
+exit=0
+
+### 6) 验收器 02_starter（应 exit 1）
+$ env TARGET=02_starter npx tsx ../04_verifier/verify.ts
+ok   K6-two-denominators reviewed=5694 disposed=4710
+ok   K7-window-30d 2026-08-29~2026-09-27
+ok   D1-trend-days-sum len=30 sum=6304
+ok   D2-heat-sum 6304
+ok   D3-heat-shape 7x24
+ok   D4-category-top8 n=9 top=8 sum=6304
+ok   D5-shift-rows n=4
+ok   D6-analyst-active-only n=123
+ok   O1-overdue-total 1382 vs 1382
+ok   O2-overdue-ratio 21.92258883248731 vs 21.92258883248731
+ok   O3-overdue-sort n=1382
+ok   O4-overdue-top1 T00014084
+ok   O5-overdue-strict-limit 超时行均为用时≥时限
+ok   F1-channel-filter 2162 < 6304
+ok   F2-priority-filter 587
+ok   F3-category-filter 692
+FAIL W1-invalid-range-flag invalid=false
+ok   W2-invalid-range-empty clues=0
+FAIL W3-out-of-range-flag invalid=false
+ok   W4-empty-valid clues=0
+ok   U1-url-roundtrip range=custom&from=2026-08-01&to=2026-08-15&channel=%E5%BE%AE%E5%8D%9A&category=%E6%99%AF%E5%8C%BA%E6%9C%8D%E5%8A%A1&priority=L2 -> {"range":"custom","from":"2026-08-01","to":"2026-08-15","channel":"微博","category":"景区服务","priority":"L2"}
+ok   V1-recent-10 n=10
+ok   R1-rubric-18 n=18
+ok   R2-rubric-ids-unique uniq=18
+SUMMARY target=02_starter passed=32 failed=4 dims={"visual":6,"functional":8,"quantitative":4}
+exit=1
+
+ALL DONE

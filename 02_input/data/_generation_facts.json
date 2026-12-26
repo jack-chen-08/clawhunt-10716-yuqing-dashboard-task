@@ -1,0 +1,37 @@
+{
+  "closed_no_review_rows": 16,
+  "disposed_before_created_rows": 10,
+  "created_at_utc_rows": 31,
+  "sentiment_zero_rows": 22,
+  "topic_l2_typo_rows": 10,
+  "reignite_event_only_rows": 24,
+  "duplicate_rows": 39,
+  "cross_midnight_rows": 8996,
+  "source_topic_dup_groups": 300,
+  "inactive_analysts": 5,
+  "seed": 20260710,
+  "date_start": "2026-07-10",
+  "date_end": "2026-09-27",
+  "days": 80,
+  "rows": {
+    "clues.csv": 17280,
+    "analysts.csv": 128,
+    "clue_events.csv": 86400,
+    "alert_rules.csv": 24,
+    "sites.csv": 36
+  },
+  "channel_share": {
+    "微博": 0.35,
+    "新闻客户端": 0.3,
+    "微信公众号": 0.2,
+    "地方论坛": 0.15
+  },
+  "peak_hours": [
+    9,
+    10,
+    19,
+    20
+  ],
+  "unique_clues": 17241,
+  "expected_valid_clues": 17231
+}

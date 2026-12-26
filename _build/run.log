@@ -1,0 +1,13 @@
+== build 2026-12-26T15:48:34+08:00
+BUILD OK
+target=02_starter exit=1
+target=03_reference exit=0
+target=variants/alt_1 exit=0
+target=variants/alt_2 exit=0
+target=mutants/m1_no_invalid_guard exit=1
+target=mutants/m2_no_reignite_event_merge exit=1
+== playwright 2026-12-26T15:49:11+08:00
+== rubric 2026-12-26T15:50:35+08:00
+PASS rubric: 18 条 {"visual":6,"functional":8,"quantitative":4} auto=18
+== done 2026-12-26T15:50:36+08:00
+DONE

@@ -1,0 +1,41 @@
+# target=02_starter
+# date=2026-12-26T15:48:34+08:00
+# cmd: cd 03_reference && TARGET=02_starter npx tsx ../04_verifier/verify.ts
+ok   S1-clue-rows 17280 vs 17280
+ok   S2-dup-dedup 39 / 17231
+ok   S3-bad-disposed-dropped 10
+ok   S4-utc-converted 31
+ok   S5-sentiment-zero-null 22
+ok   S6-unknown-l2-to-other 10
+FAIL S7-reignite-from-event 0
+ok   K1-clues 6304 vs 6304
+ok   K2-first-review-rate 86.7053038285915 vs 86.7053038285915
+ok   K3-dispose-rate 84.67091295116774 vs 84.67091295116774
+ok   K4-sentiment-avg 3 vs 3
+FAIL K5-reignite-rate 4.487435181491823 vs 4.587155963302752
+ok   K6-two-denominators reviewed=5694 disposed=4710
+ok   K7-window-30d 2026-08-29~2026-09-27
+ok   D1-trend-days-sum len=30 sum=6304
+ok   D2-heat-sum 6304
+ok   D3-heat-shape 7x24
+ok   D4-category-top8 n=9 top=8 sum=6304
+ok   D5-shift-rows n=4
+ok   D6-analyst-active-only n=123
+ok   O1-overdue-total 1382 vs 1382
+ok   O2-overdue-ratio 21.92258883248731 vs 21.92258883248731
+ok   O3-overdue-sort n=1382
+ok   O4-overdue-top1 T00014084
+ok   O5-overdue-strict-limit 超时行均为用时≥时限
+ok   F1-channel-filter 2162 < 6304
+ok   F2-priority-filter 587
+ok   F3-category-filter 692
+FAIL W1-invalid-range-flag invalid=false
+ok   W2-invalid-range-empty clues=0
+FAIL W3-out-of-range-flag invalid=false
+ok   W4-empty-valid clues=0
+ok   U1-url-roundtrip range=custom&from=2026-08-01&to=2026-08-15&channel=%E5%BE%AE%E5%8D%9A&category=%E6%99%AF%E5%8C%BA%E6%9C%8D%E5%8A%A1&priority=L2 -> {"range":"custom","from":"2026-08-01","to":"2026-08-15","channel":"微博","category":"景区服务","priority":"L2"}
+ok   V1-recent-10 n=10
+ok   R1-rubric-18 n=18
+ok   R2-rubric-ids-unique uniq=18
+SUMMARY target=02_starter passed=32 failed=4 dims={"visual":6,"functional":8,"quantitative":4}
+# exit=1

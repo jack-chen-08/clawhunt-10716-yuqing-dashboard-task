@@ -1,0 +1,25 @@
+# cmd: cd 03_reference && npx playwright test --reporter=line
+# date=2026-12-26T15:49:11+08:00
+
+Running 18 tests using 1 worker
+
+[1/18] tests/dashboard.spec.ts:23:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › V1 指标卡顺序与口径
+[2/18] tests/dashboard.spec.ts:38:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › V2 趋势折线四平台分色
+[3/18] tests/dashboard.spec.ts:51:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › V3 分类横条 Top8 降序
+[4/18] tests/dashboard.spec.ts:69:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › V4 热力图 7x24 与悬浮提示
+[5/18] tests/dashboard.spec.ts:82:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › V5 班组达标率成对条形
+[6/18] tests/dashboard.spec.ts:97:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › V6 1280/768 两档响应式
+[7/18] tests/dashboard.spec.ts:114:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › F1 时间范围三选一与非法提示
+[8/18] tests/dashboard.spec.ts:127:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › F2 平台筛选五处联动
+[9/18] tests/dashboard.spec.ts:145:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › F3 话题分类筛选联动
+[10/18] tests/dashboard.spec.ts:153:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › F4 风险等级筛选联动
+[11/18] tests/dashboard.spec.ts:160:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › F5 筛选状态可分享
+[12/18] tests/dashboard.spec.ts:180:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › F6 超时队列排序与筛选
+[13/18] tests/dashboard.spec.ts:196:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › F7 导出 CSV 与视图一致
+[14/18] tests/dashboard.spec.ts:210:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › F8 散点点选与最近 10 条
+[15/18] tests/dashboard.spec.ts:229:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › Q1 五指标卡与基线一致
+[16/18] tests/dashboard.spec.ts:238:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › Q2 超时条数与占比与基线一致
+[17/18] tests/dashboard.spec.ts:245:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › Q3 清洗口径与脏数据一致
+[18/18] tests/dashboard.spec.ts:262:3 › 10716 舆情监测数据看板 · 验收用例（18 条自动化） › Q4 首屏与重绘性能预算
+  18 passed (1.4m)
+# exit=0

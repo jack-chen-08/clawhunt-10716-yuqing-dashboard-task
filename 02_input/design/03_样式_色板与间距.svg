@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+<rect width="900" height="520" fill="#FAF7F2"/>
+<text x="32" y="46" font-size="22" fill="#1F2937" font-weight="bold">样式规范：色板 · 间距 · 圆角</text>
+<rect x="32" y="70" width="104" height="64" rx="12" fill="#FAF7F2" stroke="#E5E7EB"/>
+<text x="32" y="152" font-size="11" fill="#374151" font-weight="normal">背景 #FAF7F2</text>
+<rect x="152" y="70" width="104" height="64" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="152" y="152" font-size="11" fill="#374151" font-weight="normal">卡片 #FFFFFF</text>
+<rect x="272" y="70" width="104" height="64" rx="12" fill="#2563EB" stroke="#E5E7EB"/>
+<text x="272" y="152" font-size="11" fill="#374151" font-weight="normal">主色 #2563EB</text>
+<rect x="392" y="70" width="104" height="64" rx="12" fill="#F59E0B" stroke="#E5E7EB"/>
+<text x="392" y="152" font-size="11" fill="#374151" font-weight="normal">强调 #F59E0B</text>
+<rect x="512" y="70" width="104" height="64" rx="12" fill="#1F2937" stroke="#E5E7EB"/>
+<text x="512" y="152" font-size="11" fill="#374151" font-weight="normal">正文 #1F2937</text>
+<rect x="632" y="70" width="104" height="64" rx="12" fill="#6B7280" stroke="#E5E7EB"/>
+<text x="632" y="152" font-size="11" fill="#374151" font-weight="normal">次要 #6B7280</text>
+<rect x="752" y="70" width="104" height="64" rx="12" fill="#E5E7EB" stroke="#E5E7EB"/>
+<text x="752" y="152" font-size="11" fill="#374151" font-weight="normal">边框 #E5E7EB</text>
+<text x="32" y="200" font-size="12" fill="#374151" font-weight="normal">平台色（趋势折线）：微博 #E4572E ｜ 新闻客户端 #2E86AB ｜ 微信公众号 #2A9D8F ｜ 地方论坛 #8B5CF6 ｜ 合计 #111827 虚线</text>
+<text x="32" y="236" font-size="12" fill="#374151" font-weight="normal">间距：页面内边距 24px ｜ 卡片圆角 12px ｜ 卡片内边距 16px ｜ 栅格间距 24px</text>
+<text x="32" y="272" font-size="12" fill="#374151" font-weight="normal">字号：标题 22 ｜ 卡片数值 24–28 bold ｜ 卡片标题 12 muted ｜ 正文 13 ｜ 小字 11</text>
+<rect x="32" y="300" width="836" height="60" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="48" y="336" font-size="12" fill="#6B7280" font-weight="normal">卡片示例：上方名称 + 口径小字，下方数值 + 较上一周期 ▲/▼ 变化</text>
+<text x="32" y="396" font-size="12" fill="#374151" font-weight="normal">响应式：≥900px 五列 KPI；<900px 两列；图表两列→一列。</text>
+<text x="32" y="424" font-size="12" fill="#374151" font-weight="normal">表格：超时明细 11 列，容器 overflow-x auto；行悬停浅底；数值右对齐、文本左对齐。</text>
+</svg>

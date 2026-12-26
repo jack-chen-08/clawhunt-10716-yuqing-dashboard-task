@@ -1,0 +1,191 @@
+{
+  "version": "2.0",
+  "title": "舆情监测数据看板 · 验收 rubric（18 条）",
+  "dimensions": {
+    "visual": "视觉效果",
+    "functional": "功能行为",
+    "quantitative": "定量结果"
+  },
+  "items": [
+    {
+      "id": "V1",
+      "dimension": "visual",
+      "auto": true,
+      "test": "V1 指标卡顺序与口径",
+      "check": "五张指标卡的顺序、标题与数值格式",
+      "method": "读取 KPI 区 data-testid 卡片的顺序与文本",
+      "expected": "顺序为 线索总量（条）、首次研判达标率（%）、处置达标率（%）、情绪分（满分 5 分）、二次发酵率（%）；情绪分保留一位小数，率值保留一位小数带 %",
+      "pass": "顺序与数值格式全部一致"
+    },
+    {
+      "id": "V2",
+      "dimension": "visual",
+      "auto": true,
+      "test": "V2 趋势折线四平台分色",
+      "check": "按日线索量折线图有四个平台折线 + 合计虚线 + 图例",
+      "method": "读取 #trend-chart 内 path[data-channel] 与 .legend-item",
+      "expected": "4 条分平台折线（微博/新闻客户端/微信公众号/地方论坛，色值分别为 #e4572e/#2e86ab/#2a9d8f/#8d6e63）+ 1 条合计虚线，图例 4 项",
+      "pass": "5 条 path 存在且图例 4 项"
+    },
+    {
+      "id": "V3",
+      "dimension": "visual",
+      "auto": true,
+      "test": "V3 分类横条 Top8 降序",
+      "check": "一级话题分布为横向条形，最多 8 条 + 其他，按条数降序，条端标数值",
+      "method": "读取 [data-testid=category-bars] 各 .hbar-row 的 data-name/data-value",
+      "expected": "前 8 行（Top8）按条数非升序，第 9 行为「其他」聚合（可大于第 8 行）；各值之和=线索总量",
+      "pass": "行数、排序、数值标注全部符合"
+    },
+    {
+      "id": "V4",
+      "dimension": "visual",
+      "auto": true,
+      "test": "V4 热力图 7x24 与悬浮提示",
+      "check": "按小时线索量热力块 7 行（周一为首行）× 24 列，悬浮给出条数与占全量百分比",
+      "method": "读取 [data-testid=heatmap] 内 rect 数量与 <title> 文本",
+      "expected": "rect 数 = 168；每格 <title> 同时含「条」与「占全量」百分比；data-day=0 为周一",
+      "pass": "168 格且悬浮文案两种信息齐备"
+    },
+    {
+      "id": "V5",
+      "dimension": "visual",
+      "auto": true,
+      "test": "V5 班组达标率成对条形",
+      "check": "按值守班组预警达标率：4 个班组 × 2 个口径（首次研判、处置）",
+      "method": "读取 [data-testid=shift-bars] 各 .shift-row 的 data-shift 与两个 .pair-label",
+      "expected": "4 行（一班/二班/三班/夜班），每行含「首研」「处置」两条并带百分比数值",
+      "pass": "4 行 8 条全部存在"
+    },
+    {
+      "id": "V6",
+      "dimension": "visual",
+      "auto": true,
+      "test": "V6 1280/768 两档响应式",
+      "check": "两档视口下无横向滚动条；1280 下指标卡一行五张、图表并排；768 下指标卡两列、图表上下堆叠",
+      "method": "分别以 1280×800 与 768×1024 视口读取 scrollWidth 与 .grid-kpi 计算列数",
+      "expected": "两档 documentElement.scrollWidth ≤ innerWidth；1280 列数=5，768 列数=2",
+      "pass": "两档滚动与列数均达标"
+    },
+    {
+      "id": "F1",
+      "dimension": "functional",
+      "auto": true,
+      "test": "F1 时间范围三选一与非法提示",
+      "check": "最近 7 日/最近 30 日/自定义三选一；非法区间给出明确提示且不静默出错",
+      "method": "点选 7 日读窗口文案；自定义 2026-09-27→2026-08-01 读错误提示",
+      "expected": "7 日窗口 2026-09-21~2026-09-27；非法区间出现 data-testid=range-error 且含「不合法」",
+      "pass": "窗口文案与错误提示均出现"
+    },
+    {
+      "id": "F2",
+      "dimension": "functional",
+      "auto": true,
+      "test": "F2 平台筛选五处联动",
+      "check": "平台筛选同时作用于指标卡、折线、分类、热力、超时队列与监测员散点",
+      "method": "选渠道=微博后读 KPI 线索数、折线合计、分类合计、热力合计、超时条数",
+      "expected": "五处数值同时变化且互相一致（线索数=折线合计=分类合计=热力合计）",
+      "pass": "五处联动且一致"
+    },
+    {
+      "id": "F3",
+      "dimension": "functional",
+      "auto": true,
+      "test": "F3 话题分类筛选联动",
+      "check": "话题分类筛选生效并写入地址栏 category 参数",
+      "method": "选话题分类=景区服务读 KPI 线索数与地址栏",
+      "expected": "线索数为基线 692，地址栏含 category=景区服务",
+      "pass": "数值与地址栏一致"
+    },
+    {
+      "id": "F4",
+      "dimension": "functional",
+      "auto": true,
+      "test": "F4 风险等级筛选联动",
+      "check": "风险等级筛选生效并写入地址栏 priority 参数",
+      "method": "选风险等级=L1 读 KPI 线索数与地址栏",
+      "expected": "线索数为基线 587，地址栏含 priority=L1",
+      "pass": "数值与地址栏一致"
+    },
+    {
+      "id": "F5",
+      "dimension": "functional",
+      "auto": true,
+      "test": "F5 筛选状态可分享",
+      "check": "range/channel/category/priority 四参数写地址栏；带参打开还原；刷新保持",
+      "method": "修改筛选后 reload 读回；读取带参 URL 打开读回",
+      "expected": "刷新与带参打开后筛选与数值一致；清除筛选回到 30 日/全部/全部/全部且无残留参数",
+      "pass": "往返与清除均一致"
+    },
+    {
+      "id": "F6",
+      "dimension": "functional",
+      "auto": true,
+      "test": "F6 超时队列排序与筛选",
+      "check": "超时表按超出用时降序、并列按线索编号升序；支持按超时环节筛选；列头与需求一致",
+      "method": "读取表格行序与列头；切换 overdue-part-filter 读行数",
+      "expected": "超出用时降序、并列编号升序；列头 11 列与需求一致（首次研判用时（分）/处置用时（分））；环节筛选行数=该环节条数",
+      "pass": "排序、列头、筛选三者均符合"
+    },
+    {
+      "id": "F7",
+      "dimension": "functional",
+      "auto": true,
+      "test": "F7 导出 CSV 与视图一致",
+      "check": "导出当前视图 CSV：列头列序同页面、行数同显示、数值同页面",
+      "method": "拦截 download 读取 CSV 文本，与表格表头与行数比对",
+      "expected": "CSV 首行=页面列头（中文 11 列）；数据行数=表格显示行数",
+      "pass": "列头与行数一致"
+    },
+    {
+      "id": "F8",
+      "dimension": "functional",
+      "auto": true,
+      "test": "F8 散点点选与最近 10 条",
+      "check": "点中散点展开该监测员最近 10 条线索（含分类、首次研判用时、情绪分），点选不写地址栏",
+      "method": "点选 [data-testid=analyst-scatter] 内 circle 读 analyst-recent 行数与地址栏",
+      "expected": "行数≤10 且创建时间倒序；面板 data-analyst=选中编号；地址栏无 analyst 参数",
+      "pass": "展开与地址栏均符合"
+    },
+    {
+      "id": "Q1",
+      "dimension": "quantitative",
+      "auto": true,
+      "test": "Q1 五指标卡与基线一致",
+      "check": "默认视图（最近 30 日）五张指标卡数值与 kpi_baseline.json 一致（±0.5%）",
+      "method": "读取各 KPI 卡片 data-value 与基线比对",
+      "expected": "线索 6304；首研达标率 86.7%；处置达标率 84.7%；情绪分 3.0；二次发酵率 4.6%",
+      "pass": "五张卡全部在容差内"
+    },
+    {
+      "id": "Q2",
+      "dimension": "quantitative",
+      "auto": true,
+      "test": "Q2 超时条数与占比与基线一致",
+      "check": "超时线索条数、占当前筛选线索比例与基线一致（±0.5%）",
+      "method": "读取 overdue-total 与 overdue-ratio",
+      "expected": "1382 条，占 21.9%",
+      "pass": "两个数值均在容差内"
+    },
+    {
+      "id": "Q3",
+      "dimension": "quantitative",
+      "auto": true,
+      "test": "Q3 清洗口径与脏数据一致",
+      "check": "去重 39 行、剔除处置早于创建 10 行、Z 时区改本地 31 行、情绪 0→空 22 行、L2 错字归「其他」10 行、二次发酵仅事件 24 条后有效线索 17231 条",
+      "method": "读 ds.stats 与 02_input/data/_generation_facts.json 逐项比对",
+      "expected": "六项埋点数全部相等且有效线索数 = 17231",
+      "pass": "六项全部相等"
+    },
+    {
+      "id": "Q4",
+      "dimension": "quantitative",
+      "auto": true,
+      "test": "Q4 首屏与重绘性能预算",
+      "check": "首屏可交互 ≤ 2.5 秒；筛选变化到重绘 ≤ 500 毫秒；控制台零报错",
+      "method": "自动 Q4 首屏与重绘性能预算",
+      "expected": "首屏 ≤2500ms（三次冷加载取最短）；单次筛选重绘 ≤500ms（三次取最短）；错误数 = 0",
+      "pass": "三项均达标"
+    }
+  ]
+}
